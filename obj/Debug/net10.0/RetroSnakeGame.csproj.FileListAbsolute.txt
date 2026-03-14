@@ -1,0 +1,14 @@
+/Users/finleymorrow/Repos/RetroSnakeGame/bin/Debug/net10.0/RetroSnakeGame
+/Users/finleymorrow/Repos/RetroSnakeGame/bin/Debug/net10.0/RetroSnakeGame.deps.json
+/Users/finleymorrow/Repos/RetroSnakeGame/bin/Debug/net10.0/RetroSnakeGame.runtimeconfig.json
+/Users/finleymorrow/Repos/RetroSnakeGame/bin/Debug/net10.0/RetroSnakeGame.dll
+/Users/finleymorrow/Repos/RetroSnakeGame/bin/Debug/net10.0/RetroSnakeGame.pdb
+/Users/finleymorrow/Repos/RetroSnakeGame/obj/Debug/net10.0/RetroSnakeGame.GeneratedMSBuildEditorConfig.editorconfig
+/Users/finleymorrow/Repos/RetroSnakeGame/obj/Debug/net10.0/RetroSnakeGame.AssemblyInfoInputs.cache
+/Users/finleymorrow/Repos/RetroSnakeGame/obj/Debug/net10.0/RetroSnakeGame.AssemblyInfo.cs
+/Users/finleymorrow/Repos/RetroSnakeGame/obj/Debug/net10.0/RetroSnakeGame.csproj.CoreCompileInputs.cache
+/Users/finleymorrow/Repos/RetroSnakeGame/obj/Debug/net10.0/RetroSnakeGame.dll
+/Users/finleymorrow/Repos/RetroSnakeGame/obj/Debug/net10.0/refint/RetroSnakeGame.dll
+/Users/finleymorrow/Repos/RetroSnakeGame/obj/Debug/net10.0/RetroSnakeGame.pdb
+/Users/finleymorrow/Repos/RetroSnakeGame/obj/Debug/net10.0/RetroSnakeGame.genruntimeconfig.cache
+/Users/finleymorrow/Repos/RetroSnakeGame/obj/Debug/net10.0/ref/RetroSnakeGame.dll
